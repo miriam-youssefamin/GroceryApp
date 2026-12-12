@@ -110,6 +110,15 @@
                             android:textColor="@color/text_primary" />
                     </com.google.android.material.textfield.TextInputLayout>
 
+                    <!-- Network scanning with Ping (ICMP): finds the devices on this Wi-Fi. -->
+                    <Button
+                        android:id="@+id/btnScan"
+                        style="@style/Widget.GroceryApp.OutlinedButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:text="Scan network (Ping)" />
+
                     <LinearLayout
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"

@@ -27,19 +27,19 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.GroceryApp">
 
-        <activity android:name=".RoleSelectionActivity" android:exported="true">
+        <activity android:name=".auth.RoleSelectionActivity" android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
-        <activity android:name=".LoginActivity" android:exported="false" />
-        <activity android:name=".SignUpActivity" android:exported="false" />
-        <activity android:name=".ProfileActivity" android:exported="false" />
-        <activity android:name=".BuyerHomeActivity" android:exported="false" />
-        <activity android:name=".SellerHomeActivity" android:exported="false" />
-        <activity android:name=".ShopSettingsActivity" android:exported="false" />
-        <activity android:name=".VoipActivity" android:exported="false" />
+        <activity android:name=".auth.LoginActivity" android:exported="false" />
+        <activity android:name=".auth.SignUpActivity" android:exported="false" />
+        <activity android:name=".profile.ProfileActivity" android:exported="false" />
+        <activity android:name=".buyer.BuyerHomeActivity" android:exported="false" />
+        <activity android:name=".seller.SellerHomeActivity" android:exported="false" />
+        <activity android:name=".profile.ShopSettingsActivity" android:exported="false" />
+        <activity android:name=".voip.VoipActivity" android:exported="false" />
 
         <!-- Shares the temporary camera picture with the system camera app. -->
         <provider
